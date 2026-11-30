@@ -23,7 +23,7 @@ npm install motion-v
 
 1. [Why Motion?](#why-motion)
 2. [🍦 Platforms](#-platforms)
-3. [🎓 Examples](#-examples)
+3. [🎓 Examples](#-examples--tutorials)
 4. [🎨 Motion Studio](#-motion-studio)
 4. [🤖 Using Motion with AI](#-using-motion-with-ai)
 5. [⚡️ Motion+](#-motion)
